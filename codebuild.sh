@@ -30,7 +30,8 @@ install_phase() {
 
     echo "Installing base dependencies ===>"
     apt-get update
-    apt-get install -y curl git libxkbfile-dev time ca-certificates
+    apt-get install -y curl git time ca-certificates sudo rsync gettext-base quilt pkg-config \
+        build-essential g++ libx11-dev libxkbfile-dev libsecret-1-dev libkrb5-dev
     echo 'deb [trusted=yes] https://repo.goreleaser.com/apt/ /' |  tee /etc/apt/sources.list.d/goreleaser.list
     apt-get update
     apt-get install -y nfpm
